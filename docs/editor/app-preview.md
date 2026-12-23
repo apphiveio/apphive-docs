@@ -16,7 +16,7 @@ Para empezar limpio, sal de la vista previa o recarga la pestaña del navegador.
 
 ## Cámara sin micrófono
 
-Si tu computadora no tiene micrófono, la cámara abre igual. Puedes escanear códigos y tomar fotos, y el vídeo se graba sin sonido.
+Si tu computadora no tiene micrófono, la cámara de la vista previa web abre igual. Puedes escanear códigos y tomar fotos, y el vídeo se graba sin sonido.
 
 ## Ver los logs
 

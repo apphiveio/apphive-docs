@@ -16,7 +16,7 @@ To start clean, exit the preview or reload the browser tab.
 
 ## Camera without a microphone
 
-If your computer has no microphone, the camera still opens. You can scan codes and take photos, and video is recorded without sound.
+If your computer has no microphone, the camera still opens in the web preview. You can scan codes and take photos, and video is recorded without sound.
 
 ## Read your logs
 
