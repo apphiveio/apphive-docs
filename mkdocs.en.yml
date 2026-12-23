@@ -81,6 +81,7 @@ nav:
       - Working With Containers: app-layout/working-with-containers.md
       - Responsive Design: app-layout/responsive-design.md
       - Sidebar: app-layout/sidebar.md
+    - Preview in the editor: editor/app-preview.md
     - ⚡️ Apphive Previewer App:
       - apphive-previewer-app/README.md
       - IOS App Preview: apphive-previewer-app/ios-app-preview.md
