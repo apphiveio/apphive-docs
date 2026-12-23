@@ -706,6 +706,7 @@ nav:
       - Trabajar con contenedores: diseno-de-la-app/trabajar-con-contenedores.md
       - Diseño responsivo: diseno-de-la-app/diseno-responsivo.md
       - Menu lateral: diseno-de-la-app/menu-lateral.md
+      - Vista previa en el editor: editor/app-preview.md
     - 📱 Apphive Previewer:
       - previsualizador-apphive/README.md
       - IOS App Preview: previsualizador-apphive/ios-app-preview.md
